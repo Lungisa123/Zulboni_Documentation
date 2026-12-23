@@ -20,6 +20,8 @@ ZULBONI simplifies the process of finding work and recruiting workers through a 
 
 ## Video Demonstration
 
+**Note:** This is an outdated video, but the platform still works the same way.
+
 [Watch ZULBONI in action](https://youtu.be/g7Mpe1c9_54)
 
 ---
