@@ -1,6 +1,5 @@
 
 # ZULBONI
-#### Video Demo:  <https://youtu.be/g7Mpe1c9_54>
 <p>
   <img src="Zulboni_imgs/sign_in_mobile.png" alt="Zulboni Sign in" width="45%" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -9,104 +8,332 @@
 
 
 
-#### Description:
+**Connecting skills with opportunities.**
 
+ZULBONI is a software platform designed to connect individuals offering practical skills and general labour services with employers seeking their services.
 
-ZULBONI is a software platform designed to connect individuals who offer practical skills and general labour services with employers who require their services. It is particularly aimed at individuals who may not have formal educational qualifications, such as gardeners, painters, nannies, cleaners, builders, mechanics, plumbers, electricians, and other general labourers.
+The platform is particularly aimed at individuals who may not have formal educational qualifications but possess valuable practical skills, including gardeners, painters, cleaners, builders, mechanics, plumbers, electricians, nannies and other general labourers.
 
-The main purpose of ZULBONI is to bridge the gap between employers and workers by providing a simple and accessible platform where people can find work or find suitable workers without requiring complicated recruitment processes.
+ZULBONI simplifies the process of finding work and recruiting workers through a location-based platform where both parties can discover and connect with one another.
 
-## Registration and Location
+---
 
-Users are required to create an account before accessing the platform. During registration, the user's geographical coordinates are collected. Location is an important component of ZULBONI because it allows the system to identify relevant opportunities and potential workers based on the distance between employers and workers.
+## Video Demonstration
 
-Users locations stays private and is not visible, however they have the  ability to how far are they from other users i.e. the plartform exposes distanc betrween two parties.Geographical coordinates are required during registration because location is necessary for the platform's job-matching functionality and filtering.
+[Watch ZULBONI in action](https://youtu.be/g7Mpe1c9_54)
 
-The location information allows ZULBONI to determine which jobs are relevant to a particular worker and which workers are within a suitable distance of an employer.
+---
 
-## Setting profile
+## Table of Contents
 
-After registration users have the ability to edit the following 
+- [Platform Overview](#platform-overview)
+- [Registration and Authentication](#registration-and-authentication)
+- [Location and Geographical Matching](#location-and-geographical-matching)
+- [User Profiles](#user-profiles)
+- [My Work](#my-work)
+- [Job Posting](#job-posting)
+- [Managing Job Posts](#managing-job-posts)
+- [Managing Applicants](#managing-applicants)
+- [My Applications](#my-applications)
+- [Saved Posts](#saved-posts)
+- [Notifications](#notifications)
+- [Communication and Messaging](#communication-and-messaging)
+- [Finding Workers](#finding-workers)
+- [Searching for Jobs](#searching-for-jobs)
+- [User Ratings](#user-ratings)
+- [Privacy and User Safety](#privacy-and-user-safety)
+- [Settings and Account Management](#settings-and-account-management)
 
-* Uploading their profile picture
-* Bio
-* Skills
+---
 
-The profile picture will be set to **Zulboni's** default profile if they choose not to change it.
+## Platform Overview
 
-Updating their skills is highly recommended as it increases their chances of employment and makes it easier for employers to find them.
+![ZULBONI Homepage](Zulboni_imgs/desktop_index_page.png)
 
-## Posting Jobs
+ZULBONI provides an accessible environment where employers can find workers and individuals can discover employment opportunities based on their skills and geographical location.
 
-Employers can create job postings and provide information about the work they require. They can specify the  maximun number of candidates they are willing to accept between **1** and **30** in other words determine when applications should stop being accepted this, if an employer chooses not to set the number, it will be set to the default number which is **15**
+The platform incorporates job postings, worker discovery, applications, notifications, messaging, user ratings and location-based filtering.
 
-Employers can also control who can see their job posting by specifying a maximum distance. For example, an employer may choose to make a job visible only to workers within a 10-kilometre radius of the job location.The default is set to **5 KM** , however the employer has the flexibility to choose from **1 KM** to **30 KM**
+## Registration and Authentication
 
-Once a suitable job is available to a worker, the worker can express interest by simply clicking the **Interested** button. After selecting it, the button changes to **Uninterested**, allowing the worker to withdraw their interest if they change their mind.
+![Registration](Zulboni_imgs/register_desktop.png)
 
-When a worker expresses interest, the employer receives a notification identifying the worker who is interested in the job.
+![Login](Zulboni_imgs/login_desktop.png)
+
+Users must create an account before accessing the platform.
+
+During registration, geographical coordinates are collected to support ZULBONI's location-based matching functionality.
+
+Registered users authenticate using their account credentials.
+
+## Location and Geographical Matching
+
+Location is an important component of ZULBONI's matching functionality.
+
+Geographical coordinates are used to:
+
+- Identify relevant employment opportunities.
+- Determine the distance between employers and potential workers.
+- Filter users based on geographical proximity.
+- Improve the relevance of job and worker discovery.
+
+Users' exact geographical coordinates are not publicly exposed. Instead, the platform displays the calculated distance between users.
+
+ZULBONI restricts user discovery to a maximum geographical distance of **30 kilometres**.
+
+Users can also update their registered location through the Settings page.
+
+## User Profiles
+
+![Own Profile](Zulboni_imgs/own_profile_desktop.png)
+
+![Other User Profile](Zulboni_imgs/other_profile_desktop.png)
+
+Users can customise their profiles by:
+
+- Uploading a profile picture.
+- Adding a biography.
+- Specifying their skills.
+- Updating personal profile information.
+
+Users who do not upload a profile picture are assigned ZULBONI's default profile image.
+
+### Editing Profiles
+
+![Edit Profile](Zulboni_imgs/edit_profile_desktop.png)
+
+Users can update their profile information through the dedicated Edit Profile page.
+
+## My Work
+
+ZULBONI provides a **My Work** section where users can upload pictures showcasing work they have previously completed or are capable of doing.
+
+This allows workers to visually demonstrate their practical skills and experience.
+
+Uploaded pictures become part of the user's profile, allowing employers to examine examples of their work when evaluating potential candidates.
+
+Examples include:
+
+- Garden maintenance and landscaping.
+- Painting and construction.
+- Plumbing and electrical work.
+- Carpentry and furniture making.
+- Cleaning and other general labour services.
+
+## Job Posting
+
+![Job Posting](Zulboni_imgs/post_desktop.png)
+
+Employers can create job postings describing the services or labour they require.
+
+### Maximum Applicants
+
+Employers can specify the maximum number of candidates they are willing to consider.
+
+- Minimum: **1 applicant**
+- Maximum: **30 applicants**
+- Default: **15 applicants**
+
+Once the configured applicant limit is reached, additional applications are no longer accepted.
+
+### Maximum Geographical Distance
+
+Employers can control how far their job postings are visible to potential workers.
+
+- Minimum: **1 KM**
+- Maximum: **30 KM**
+- Default: **5 KM**
+
+Job postings remain active for **7 days** before expiring.
+
+## Managing Job Posts
+
+![My Posts](Zulboni_imgs/my_post_desktop.png)
+
+Employers can manage their published opportunities through the **My Posts** section.
+
+Available functionality includes:
+
+- **Edit posts:** Modify existing job postings.
+- **Renew posts:** Renew expired job postings to make opportunities available again.
+- **Close posts:** Manually close a job posting when a suitable candidate has been found or additional applicants are no longer required.
+- **Hide posts:** Hide posts users do not wish to see.
+- **Report posts:** Report inappropriate content or job postings.
 
 ## Managing Applicants
 
-Employers can access their job postings through the **My Posts** section. Each post displays the applicants who have expressed interest.
+Employers can access applicants through their published job postings.
 
-If nobody has expressed interest, the employer will see **NO APPLICANTS**.
+When nobody has applied, the platform displays:
 
-When applicants are available, the employer can review them and choose to message or remove an applicant.
+`NO APPLICANTS`
 
-If an applicant is removed, the number of available applicant spaces is increased. This creates an opportunity for another worker to express interest in the job.
+Employers can:
 
-This allows employers to maintain control over the people they are willing to consider for a particular job.
+- Review applicants.
+- Message interested individuals.
+- Remove applicants.
 
-## Communication Between Employers and Workers
+Removing an applicant frees an applicant slot, allowing another worker to express interest in the opportunity.
 
-If an employer chooses to message an applicant, the two parties can communicate directly and discuss the details of the work.
+## My Applications
 
-They can discuss matters such as:
+![My Applications](Zulboni_imgs/my_applications_desktop.png)
 
-* Payment or budget
-* Exact location
-* Amount of work
-* Working arrangements
-* Additional requirements
+The **My Applications** page allows workers to view job postings they have previously expressed interest in.
 
-ZULBONI facilitates the initial connection between the employer and worker, while the final working arrangement is determined between the two parties.
+Workers can withdraw their interest in a job by selecting **Uninterested**.
 
-Workers can also withdraw their interest in a job. If they select **Uninterested**, the option changes back to **Interested**, allowing them to express interest again if they change their mind.
+The option changes back to **Interested**, allowing them to express interest again if they change their mind.
 
-## Searching for Workers
+## Saved Posts
 
-ZULBONI also allows employers to find workers without creating a job posting. This gives employers another way of finding people with the skills they require. The workers are sorted in ascending order in terms of distance 
+![Saved Posts](Zulboni_imgs/saved_jobs_desk.png)
 
-Employers can search for workers using information such as:
+Users can save job postings they find interesting.
 
-* Skills
-* Name
-* Surname
+Saved opportunities can be accessed through a dedicated **Saved Posts** page.
 
-For example, an employer looking for a gardener can search for the relevant skill and view workers who have identified gardening as one of their skills.
+Saving a post is separate from expressing interest in it.
 
-Employers can then open a worker's profile to learn more about them. A profile may contain a profile picture, name, surname, skills, biography, and other relevant information.
+## Notifications
 
-## Searching for jobs 
-Workers have the flexibility to search for jobs of interest, rather than scrolling. The search page has the following  buttons
-* All
-* People
-* Jobs 
+![Notifications](Zulboni_imgs/desktop_notifications.png)
 
+ZULBONI incorporates a notification system to keep users informed about relevant activity on the platform.
 
-So workers can have the flexibility to simply click **jobs** and see all relavent jobs, if no relavent jobs are available **No results found** will be returned
+Employers receive notifications when individuals express interest in their job postings.
 
+## Communication and Messaging
 
-## Overall Function
+![Messages](Zulboni_imgs/desktop_messages.png)
+
+ZULBONI provides direct messaging between employers and workers.
+
+When an employer identifies a suitable applicant, they can initiate a conversation to discuss:
+
+- Payment and budget.
+- Exact working location.
+- Amount of work required.
+- Working arrangements.
+- Additional requirements.
+
+### Chat Search
+
+Users can search for people they have previously interacted with.
+
+Rather than scrolling through their entire conversation list, users can search for specific individuals and access their conversations more efficiently.
+
+![Message Conversation](Zulboni_imgs/message_text_desktp.png)
+
+## Finding Workers
+
+![Worker Search](Zulboni_imgs/desktop_search.png)
+
+Employers can search for workers without creating a job posting.
+
+The search functionality allows employers to identify potential workers using:
+
+- Skills.
+- Name.
+- Surname.
+
+Search results are arranged in ascending order according to geographical distance.
+
+Employers can open individual profiles to examine available information and determine whether a worker meets their requirements.
+
+## Searching for Jobs
+
+Workers can actively search for employment opportunities instead of relying exclusively on the main job feed.
+
+The search interface provides three categories:
+
+- **All:** Displays relevant people and job-related results.
+- **People:** Displays relevant user profiles.
+- **Jobs:** Displays relevant job postings.
+
+If no matching results are available, the platform displays:
+
+`No results found`
+
+## User Ratings
+
+ZULBONI incorporates a user rating system that allows users to rate other individuals on the platform.
+
+This functionality introduces a reputation component, giving users an additional way to evaluate their interactions with other members.
+
+## Privacy and User Safety
+
+ZULBONI incorporates features that allow users to manage their interactions and control the content they encounter.
+
+### Blocking Users
+
+Users can block other individuals, giving them greater control over unwanted interactions.
+
+### Viewing Blocked Users
+
+Users can access a dedicated list of accounts they have blocked through the Settings page.
+
+### Reporting
+
+Users can report inappropriate posts or other content that requires attention.
+
+### Hiding Posts
+
+Users can hide posts they do not wish to see.
+
+### Location Privacy
+
+Exact geographical coordinates are not publicly displayed. The platform exposes calculated distances instead.
+
+## Settings and Account Management
+
+![Settings](Zulboni_imgs/settings_desk_1.png)
+
+![Additional Settings](Zulboni_imgs/settings_2_desk.png)
+
+The Settings page provides users with essential account-management functionality.
+
+Users can:
+
+- Change their account password.
+- Change their registered email address.
+- Update their geographical location.
+- View their blocked users.
+- Delete their account.
+- Log out of the platform.
+
+---
+
+## Core Functionality
 
 ZULBONI provides three primary ways for employers and workers to connect:
 
-1. **Employers post jobs and allow suitable nearby workers to express interest.**
-2. **Employers search directly for workers based on their skills or personal information.**
-3. **Workers search for jobs based on their skills**
+1. **Job Discovery:** Employers publish opportunities and allow nearby workers to express interest.
+2. **Worker Discovery:** Employers search for individuals based on skills and personal information.
+3. **Employment Discovery:** Workers search for available opportunities based on their interests and requirements.
 
-By combining location, skills, job postings, worker profiles, applications, notifications, and messaging, ZULBONI provides a straightforward way for employers to find suitable workers and for workers to discover relevant employment opportunities.
+These capabilities are supported by:
 
-The platform is designed around simplicity, allowing users to focus on finding work or finding workers rather than navigating complicated recruitment systems.
+- Location-based matching.
+- Customisable user profiles.
+- Work portfolios.
+- Job applications.
+- Saved job postings.
+- Notifications.
+- Direct messaging and chat search.
+- User ratings.
+- Blocking and reporting.
+- Job editing and renewal.
+- Job expiration and closure.
+- Account management.
 
+---
+
+## Project Objective
+
+ZULBONI aims to make practical skills and general labour services more accessible to the employment market.
+
+The platform focuses on connecting people based on their abilities, geographical proximity and employment requirements, without making formal educational qualifications a prerequisite for discovering opportunities.
+
+**ZULBONI — Connecting skills with opportunities.**
