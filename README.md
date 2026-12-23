@@ -206,7 +206,7 @@ Employers receive notifications when individuals express interest in their job p
 
 ## Communication and Messaging
 
-![Messages](Zulboni_imgs/desktop_messages.png)
+![Messages](Zulboni_imgs/message_text_desktp.png)
 
 ZULBONI provides direct messaging between employers and workers.
 
@@ -224,7 +224,7 @@ Users can search for people they have previously interacted with.
 
 Rather than scrolling through their entire conversation list, users can search for specific individuals and access their conversations more efficiently.
 
-![Message Conversation](Zulboni_imgs/message_text_desktp.png)
+![Message Conversation](Zulboni_imgs/desktop_messages.png)
 
 ## Finding Workers
 
