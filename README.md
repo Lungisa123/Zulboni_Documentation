@@ -306,6 +306,7 @@ Users can:
 ---
 
 ## Core Functionality
+<img src="Zulboni_imgs/index_page mobile.png" alt="Zulboni register" width="45%" />
 
 ZULBONI provides three primary ways for employers and workers to connect:
 
