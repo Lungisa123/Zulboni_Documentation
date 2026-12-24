@@ -340,3 +340,13 @@ ZULBONI aims to make practical skills and general labour services more accessibl
 The platform focuses on connecting people based on their abilities, geographical proximity and employment requirements, without making formal educational qualifications a prerequisite for discovering opportunities.
 
 **ZULBONI — Connecting skills with opportunities.**
+
+
+
+## Built With
+
+Python, Flask, PostgreSQL, Jinja, JavaScript, HTML, CSS, Bootstrap, Socket.IO, Flask-WTF, Pillow
+
+## Developer
+
+Lungisa
