@@ -342,11 +342,18 @@ The platform focuses on connecting people based on their abilities, geographical
 **ZULBONI — Connecting skills with opportunities.**
 
 
-
 ## Built With
 
-Python, Flask, PostgreSQL, Jinja, JavaScript, HTML, CSS, Bootstrap, Socket.IO, Flask-WTF, Pillow
+| Layer | Technologies |
+|---|---|
+| Language | Python, JavaScript, HTML, CSS |
+| Backend | Flask, Jinja, Flask-WTF, Flask-Limiter, Socket.IO |
+| Database | PostgreSQL |
+| Frontend | Bootstrap, JavaScript |
+| Images | Pillow, python-magic |
+| Security | Password hashing, CSRF protection, parameterised SQL, rate limiting |
+| Tools | Git, GitHub, Linux |
 
 ## Developer
 
-Lungisa
+Lungisa Mashabela
